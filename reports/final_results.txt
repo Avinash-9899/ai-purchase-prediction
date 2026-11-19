@@ -1,0 +1,9 @@
+Dataset: UCI Online Retail (real transactional data)
+Source: https://archive.ics.uci.edu/dataset/352/online+retail
+Customers: 4,070
+Positive labels (purchase in final 30 days): 1,380
+Selected model (validation PR-AUC): Random Forest (0.6509)
+Classification threshold (validation-tuned): 0.510215
+Held-out test metrics: ACCURACY=0.7054, PRECISION=0.5722, RECALL=0.5169, F1=0.5431, ROC_AUC=0.7120, PR_AUC=0.6047
+Test confusion matrix [actual rows, predicted columns]: [[324, 80], [100, 107]]
+Only the selected model is evaluated on the held-out test partition.

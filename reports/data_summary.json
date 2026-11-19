@@ -1,0 +1,19 @@
+{
+  "dataset_name": "UCI Online Retail",
+  "dataset_url": "https://archive.ics.uci.edu/dataset/352/online+retail",
+  "license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+  "synthetic": false,
+  "source_rows": 541909,
+  "valid_purchase_lines": 392692,
+  "eligible_customers": 4070,
+  "customers_with_future_purchase": 1380,
+  "transaction_invoices": 18532,
+  "unique_products": 3665,
+  "prediction_cutoff": "2011-11-09T12:50:00",
+  "target_horizon_days": 30,
+  "event_distribution": {
+    "purchase lines": 392692,
+    "invoices": 18532,
+    "customers": 4338
+  }
+}
